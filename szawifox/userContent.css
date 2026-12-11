@@ -1,0 +1,13 @@
+*{
+    border-radius: 0 !important;
+}
+.search-handoff-button{
+    background-color: #004944 !important;
+}
+.logo{
+    display: none !important;
+}
+.wordmark{
+    margin: 0 !important;
+    background: url("./zasoby/szawifox.svg") no-repeat center center !important;
+}

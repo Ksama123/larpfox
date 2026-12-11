@@ -1,0 +1,9 @@
+*{
+    border-radius: 0 !important;
+}
+.buttons-wrapper{
+    display: none !important;
+}
+#sidebar-tools-and-extensions-splitter{
+    display: none !important;
+}
